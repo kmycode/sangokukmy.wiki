@@ -7,3 +7,6 @@ Welcome to the sangokukmy wiki!
 # ごみばこ
 * [[API一覧]]
 * [[認証]]
+
+# あすかめも
+* [[宣伝文]]
