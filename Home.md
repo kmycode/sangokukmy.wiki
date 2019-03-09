@@ -2,6 +2,7 @@ Welcome to the sangokukmy wiki!
 
 # 三国志NETの基本
 * [[三国志NETの基本]]
+* [[入力時判定と実行時判定]]
 
 # KMY独自要素
 * [[リアルタイム更新|リアルタイム更新について]]
