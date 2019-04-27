@@ -1,5 +1,7 @@
 Welcome to the sangokukmy wiki!
 
+[[リリースノート]]
+
 # 三国志NETの基本
 * [[三国志NETの基本]]
 * [[武将能力、役職による役割分担|役割分担]]
